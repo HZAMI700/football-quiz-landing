@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Football Quiz — Guess 1,000+ Players, Clubs &amp; Legends | Google Play</title>
+  <meta name="description" content="Are you the GOAT of football knowledge? Guess 1,000+ footballers, 500+ clubs, and 5,000+ questions across Daily Quiz, 1v1 Duels, Survival Mode, and League Climb. Download free on Google Play." />
+  <meta property="og:title" content="Football Quiz — Test Your Football Knowledge" />
+  <meta property="og:description" content="Guess 1,000+ footballers! Test your soccer IQ in daily quiz duels. Free on Google Play." />
+  <meta property="og:image" content="assets/banner.png" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Background Stadium Atmosphere -->
+  <div class="stadium-bg" aria-hidden="true">
+    <div class="floodlight floodlight-left"></div>
+    <div class="floodlight floodlight-right"></div>
+    <div class="pitch-grid"></div>
+  </div>
+
+  <!-- Sticky Header (always keeps Download CTA visible) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Football Quiz Home">
+        <img src="assets/icon.png" alt="Football Quiz App Icon" class="brand-icon" width="44" height="44" />
+        <div class="brand-text">
+          <span class="brand-name">FOOTBALL <span>QUIZ</span></span>
+          <span class="brand-sub">by hzamidev · Trivia</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#modes">Game Modes</a>
+        <a href="#database">Leagues &amp; Stats</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#app-info">App Info</a>
+      </nav>
+
+      <a
+        href="https://play.google.com/store/apps/details?id=com.footballquiz.com"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-play btn-sm header-cta"
+      >
+        <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path fill="currentColor" d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.341V3.155c0-.517.224-.998.61-1.341zm11.244 11.245l2.893 2.893-11.252 6.453 8.359-9.346zm3.896-2.192l2.633 1.51c.823.472.823 1.662 0 2.134l-2.633 1.51-3.175-3.175 3.175-3.179zM6.495 1.595l11.252 6.453-2.893 2.893-8.359-9.346z"/>
+        </svg>
+        <span>Get on Google Play</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ABOVE-THE-FOLD HERO: Game Icon + Core Pitch + Download CTA visible without scrolling -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="app-identity-row">
+            <div class="hero-icon-wrap">
+              <img src="assets/icon.png" alt="Football Quiz Official App Icon" class="hero-icon" width="96" height="96" />
+              <span class="badge-free">FREE</span>
+            </div>
+            <div class="hero-badges">
+              <span class="pill pill-gold">2025/2026 Season Updated</span>
+              <span class="pill pill-blue">Offline Mode</span>
+              <span class="pill pill-green">Rated Everyone</span>
+            </div>
+          </div>
+
+          <h1 class="hero-title">
+            THE ULTIMATE <span class="text-gold">FOOTBALL QUIZ</span> CHALLENGE
+          </h1>
+
+          <p class="hero-lead">
+            Are you the GOAT of football knowledge? Guess <strong>1,000+ footballers</strong> from photos, identify <strong>500+ club crests</strong>, trace iconic transfers, and test your soccer IQ across <strong>5,000+ questions</strong>.
+          </p>
+
+          <!-- Primary Google Play Download Button (guaranteed above the fold) -->
+          <div class="hero-actions">
+            <a
+              id="hero-download-btn"
+              href="https://play.google.com/store/apps/details?id=com.footballquiz.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-play btn-hero"
+            >
+              <svg class="play-icon-lg" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#00E676" d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.341V3.155c0-.517.224-.998.61-1.341z"/>
+                <path fill="#FFEA00" d="M18.75 10.867l2.633 1.51c.823.472.823 1.662 0 2.134l-2.633 1.51-3.175-3.175 3.175-3.179z"/>
+                <path fill="#FF3D00" d="M14.854 13.059l2.893 2.893-11.252 6.453 8.359-9.346z"/>
+                <path fill="#00B0FF" d="M6.495 1.595l11.252 6.453-2.893 2.893-8.359-9.346z"/>
+              </svg>
+              <span class="btn-play-copy">
+                <small>GET IT ON</small>
+                <strong>Google Play</strong>
+              </span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a href="#demo-quiz" class="btn btn-outline">
+              Play Quick Demo
+            </a>
+          </div>
+
+          <div class="hero-stats" aria-label="Game highlights">
+            <div class="stat-chip">
+              <strong>5,000+</strong>
+              <span>Questions</span>
+            </div>
+            <div class="stat-chip">
+              <strong>1,000+</strong>
+              <span>Footballers</span>
+            </div>
+            <div class="stat-chip">
+              <strong>500+</strong>
+              <span>World Clubs</span>
+            </div>
+            <div class="stat-chip">
+              <strong>8</strong>
+              <span>League Tiers</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Showcase -->
+        <div class="hero-visual">
+          <div class="phone-showcase">
+            <div class="phone-frame phone-main">
+              <img src="assets/shot1.png" alt="Football Quiz gameplay — Guess the Club Logo from a 4-3-3 lineup" id="hero-active-shot" />
+            </div>
+            <div class="phone-frame phone-side phone-side-left">
+              <img src="assets/shot2.png" alt="Football Quiz gameplay — Guess the Legend photo challenge" />
+            </div>
+            <div class="phone-frame phone-side phone-side-right">
+              <img src="assets/shot3.png" alt="Football Quiz gameplay — Guess the Transfers career path" />
+            </div>
+          </div>
+          <div class="hero-caption-pills" aria-label="Switch preview screenshot">
+            <button type="button" class="shot-tab active" data-shot="assets/shot1.png">Lineup XI</button>
+            <button type="button" class="shot-tab" data-shot="assets/shot2.png">Guess Legend</button>
+            <button type="button" class="shot-tab" data-shot="assets/shot3.png">Transfers</button>
+            <button type="button" class="shot-tab" data-shot="assets/shot5.png">Club Logo</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURE BANNER STRIP -->
+    <section class="banner-strip">
+      <div class="container">
+        <div class="banner-card">
+          <img src="assets/banner.png" alt="Football Quiz — Test Your Football Knowledge official banner" class="banner-img" />
+          <div class="banner-overlay">
+            <div>
+              <span class="eyebrow">Football Quiz Master 2026</span>
+              <h2>Every Transfer. Every Trophy. Every Legendary Moment.</h2>
+              <p>From Messi to Mbappé, from the Premier League to the World Cup — prove you know the beautiful game inside out.</p>
+            </div>
+            <a
+              href="https://play.google.com/store/apps/details?id=com.footballquiz.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-gold"
+            >
+              Download Free Now
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GAME MODES SECTION -->
+    <section id="modes" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Game Modes for Every Fan</span>
+          <h2>5 Competitive Modes &amp; Puzzle Formats</h2>
+          <p>Whether you're a casual matchday fan or a hardcore stat obsessive, pick your mode and climb from Rookie to GOAT.</p>
+        </div>
+
+        <div class="modes-grid">
+          <article class="mode-card">
+            <div class="mode-icon">📅</div>
+            <h3>Daily Quiz</h3>
+            <p>10 fresh questions every day. Keep your streak alive and climb the global daily leaderboard.</p>
+          </article>
+
+          <article class="mode-card">
+            <div class="mode-icon">⚔️</div>
+            <h3>1v1 Duels</h3>
+            <p>Challenge friends or random opponents in real-time head-to-head football trivia battles.</p>
+          </article>
+
+          <article class="mode-card">
+            <div class="mode-icon">🔥</div>
+            <h3>Survival Mode</h3>
+            <p>One wrong answer and you're out. Test your nerve and see how far your streak can go.</p>
+          </article>
+
+          <article class="mode-card">
+            <div class="mode-icon">🏆</div>
+            <h3>League Climb</h3>
+            <p>Rise through 8 divisions from Rookie to GOAT and unlock exclusive rewards at every level.</p>
+          </article>
+
+          <article class="mode-card">
+            <div class="mode-icon">🎯</div>
+            <h3>Category Challenge</h3>
+            <p>Choose your specialty: Premier League, Champions League, World Cup, transfers, tactics &amp; more.</p>
+          </article>
+
+          <article class="mode-card mode-card-highlight">
+            <div class="mode-icon">🧩</div>
+            <h3>Visual &amp; Career Puzzles</h3>
+            <p>Guess clubs from 4-3-3 lineups &amp; crests, identify legends from photos, and trace player transfer timelines.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MASSIVE QUESTION DATABASE & FEATURES -->
+    <section id="database" class="section section-alt">
+      <div class="container db-grid">
+        <div class="db-col">
+          <span class="eyebrow">Massive Question Database</span>
+          <h2>Updated Weekly for the 2025/2026 Season</h2>
+          <p class="muted">
+            Built with thousands of verified football trivia challenges spanning domestic leagues, continental cup nights, and historic international tournaments.
+          </p>
+
+          <div class="league-pills" aria-label="Covered leagues and competitions">
+            <span>Premier League</span>
+            <span>La Liga</span>
+            <span>Serie A</span>
+            <span>Bundesliga</span>
+            <span>Ligue 1</span>
+            <span>UEFA Champions League</span>
+            <span>Europa League</span>
+            <span>FIFA World Cup</span>
+            <span>UEFA Euro</span>
+            <span>Copa América</span>
+          </div>
+
+          <div class="db-numbers">
+            <div class="db-num-box">
+              <strong>5,000+</strong>
+              <span>Curated Questions</span>
+            </div>
+            <div class="db-num-box">
+              <strong>1,000+</strong>
+              <span>Player Photo Cards</span>
+            </div>
+            <div class="db-num-box">
+              <strong>500+</strong>
+              <span>Clubs Worldwide</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="features-col">
+          <span class="eyebrow">Features That Keep You Coming Back</span>
+          <h2>Power-Ups, Offline Play &amp; Global Glory</h2>
+
+          <ul class="feature-list">
+            <li>
+              <span class="feat-badge">💡</span>
+              <div>
+                <strong>Hints &amp; Power-Ups</strong>
+                <p>Stuck on a tough level? Use 50/50, Ask the Crowd, Reveal a Letter, or Remove extra letters.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feat-badge">🌍</span>
+              <div>
+                <strong>Global Leaderboards</strong>
+                <p>Compete with football fans from every corner of the globe and defend your ranking.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feat-badge">🎖️</span>
+              <div>
+                <strong>100+ Achievements &amp; Badges</strong>
+                <p>Earn coins, stars, and unlock over 100 achievements as you master every football era.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feat-badge">✈️</span>
+              <div>
+                <strong>Offline Mode &amp; Multi-Language</strong>
+                <p>No internet? Play anytime, anywhere. Available in English, Spanish, French, Arabic, Portuguese &amp; more.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feat-badge">🆓</span>
+              <div>
+                <strong>100% Free to Play</strong>
+                <p>Download and start playing immediately — no subscription required.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREENSHOTS GALLERY -->
+    <section id="screenshots" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Inside the Game</span>
+          <h2>Official Screenshots</h2>
+          <p>Click any screenshot to inspect it full-size.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <button type="button" class="shot-card" data-full="assets/shot1.png" data-caption="Guess the Club Logo — 4-3-3 Starting XI (2025-26)">
+            <img src="assets/shot1.png" alt="Guess the Club Logo 4-3-3 lineup puzzle" />
+            <span>Lineup XI Puzzle</span>
+          </button>
+
+          <button type="button" class="shot-card" data-full="assets/shot2.png" data-caption="Guess the Legend — Most Capped Italian Player">
+            <img src="assets/shot2.png" alt="Guess the Legend photo quiz" />
+            <span>Guess the Legend</span>
+          </button>
+
+          <button type="button" class="shot-card" data-full="assets/shot3.png" data-caption="Guess the Transfers — Trace the Career Path">
+            <img src="assets/shot3.png" alt="Guess the Transfers career path puzzle" />
+            <span>Transfer Timeline</span>
+          </button>
+
+          <button type="button" class="shot-card" data-full="assets/shot5.png" data-caption="Guess the Club Logo — Iconic Crests">
+            <img src="assets/shot5.png" alt="Guess the Club Logo crest puzzle" />
+            <span>Club Crest Quiz</span>
+          </button>
+
+          <button type="button" class="shot-card" data-full="assets/shot4.png" data-caption="Football Quiz — Test Your Football Knowledge">
+            <img src="assets/shot4.png" alt="Football Quiz splash and loading screen" />
+            <span>Matchday UI</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE MINI-DEMO QUIZ -->
+    <section id="demo-quiz" class="section section-alt">
+      <div class="container">
+        <div class="quiz-box">
+          <div class="quiz-head">
+            <span class="eyebrow">Try a 3-Question Warmup</span>
+            <h2>Think You Know Football?</h2>
+          </div>
+
+          <div id="quiz-stage" class="quiz-stage">
+            <div class="quiz-meta">
+              <span id="quiz-progress">Question 1 of 3</span>
+              <span id="quiz-score">Score: 0</span>
+            </div>
+            <p id="quiz-clue" class="quiz-clue"></p>
+            <h3 id="quiz-question" class="quiz-question"></h3>
+            <div id="quiz-options" class="quiz-options"></div>
+            <div id="quiz-feedback" class="quiz-feedback" aria-live="polite"></div>
+          </div>
+
+          <div id="quiz-done" class="quiz-done hidden">
+            <h3>Warmup Complete! <span id="quiz-final-score"></span></h3>
+            <p>Ready for 5,000+ real questions, 1v1 Duels, and Survival Mode?</p>
+            <div class="quiz-done-actions">
+              <a
+                href="https://play.google.com/store/apps/details?id=com.footballquiz.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-play"
+              >
+                Download Football Quiz on Google Play
+              </a>
+              <button type="button" id="quiz-restart" class="btn btn-outline">Play Again</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPLETE APP INFO & GOOGLE PLAY METADATA -->
+    <section id="app-info" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Google Play Store Details</span>
+          <h2>Complete Game &amp; Technical Information</h2>
+        </div>
+
+        <div class="info-layout">
+          <div class="info-summary-card">
+            <div class="info-header">
+              <img src="assets/icon.png" alt="Football Quiz Icon" width="72" height="72" class="info-icon" />
+              <div>
+                <h3>Football Quiz</h3>
+                <p class="dev-name">Offered by <strong>hzamidev</strong> · Trivia</p>
+                <div class="info-tags">
+                  <span>Free</span>
+                  <span>Contains ads</span>
+                  <span>Everyone</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="info-specs">
+              <div class="spec-item">
+                <span>Package ID</span>
+                <strong>com.footballquiz.com</strong>
+              </div>
+              <div class="spec-item">
+                <span>Version</span>
+                <strong>1.1.0</strong>
+              </div>
+              <div class="spec-item">
+                <span>Requires Android</span>
+                <strong>7.0 and up</strong>
+              </div>
+              <div class="spec-item">
+                <span>Updated on</span>
+                <strong>Nov 30, 2026</strong>
+              </div>
+              <div class="spec-item">
+                <span>Released on</span>
+                <strong>Oct 11, 2026</strong>
+              </div>
+              <div class="spec-item">
+                <span>Downloads</span>
+                <strong>100+</strong>
+              </div>
+              <div class="spec-item">
+                <span>Content Rating</span>
+                <strong>Everyone</strong>
+              </div>
+              <div class="spec-item">
+                <span>Languages</span>
+                <strong>EN, ES, FR, AR, PT &amp; more</strong>
+              </div>
+            </div>
+
+            <div class="whats-new">
+              <h4>What's New (v1.1.0)</h4>
+              <p>New version of the game — fixed many issues and bugs for smoother quiz duels and faster level progression.</p>
+            </div>
+          </div>
+
+          <div class="info-safety-card">
+            <h3>Data Safety &amp; Developer Info</h3>
+            <ul class="safety-list">
+              <li>
+                <strong>🔒 No data shared with third parties</strong>
+                <span>Declared by developer on Google Play Data Safety.</span>
+              </li>
+              <li>
+                <strong>🛡️ No data collected</strong>
+                <span>Play without invasive personal data collection.</span>
+              </li>
+              <li>
+                <strong>👨‍👩‍👧 Play Families Policy</strong>
+                <span>Committed to follow the Google Play Families Policy.</span>
+              </li>
+              <li>
+                <strong>✉️ Developer Contact</strong>
+                <span><a href="mailto:hzamidev@gmail.com">hzamidev@gmail.com</a> · Tunisia</span>
+              </li>
+              <li>
+                <strong>📄 Privacy Policy</strong>
+                <span><a href="https://sites.google.com/view/football-quiz-policy/accueil" target="_blank" rel="noopener noreferrer">Official Privacy Policy</a></span>
+              </li>
+            </ul>
+
+            <a
+              href="https://play.google.com/store/apps/details?id=com.footballquiz.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-play btn-full"
+            >
+              Open in Google Play Store →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/icon.png" alt="Football Quiz Icon" width="32" height="32" />
+        <span>Football Quiz (com.footballquiz.com) · Developer: hzamidev</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://play.google.com/store/apps/details?id=com.footballquiz.com" target="_blank" rel="noopener noreferrer">Google Play</a>
+        <a href="https://sites.google.com/view/football-quiz-policy/accueil" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+        <a href="mailto:hzamidev@gmail.com">Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Screenshots -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Screenshot preview">
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close preview">×</button>
+    <img id="lightbox-img" alt="Screenshot preview" />
+    <p id="lightbox-caption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
