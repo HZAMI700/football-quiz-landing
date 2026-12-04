@@ -1,4 +1,22 @@
 (() => {
+  // 0. Mobile menu drawer toggle
+  const menuBtn = document.getElementById('mobile-menu-btn');
+  const mobileDrawer = document.getElementById('mobile-drawer');
+
+  menuBtn?.addEventListener('click', () => {
+    if (!mobileDrawer) return;
+    const isOpen = !mobileDrawer.classList.contains('hidden');
+    mobileDrawer.classList.toggle('hidden', isOpen);
+    menuBtn.setAttribute('aria-expanded', String(!isOpen));
+  });
+
+  mobileDrawer?.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => {
+      mobileDrawer.classList.add('hidden');
+      menuBtn?.setAttribute('aria-expanded', 'false');
+    });
+  });
+
   // 1. Hero screenshot switcher
   const activeShot = document.getElementById('hero-active-shot');
   const shotTabs = document.querySelectorAll('.shot-tab');

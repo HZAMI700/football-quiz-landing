@@ -23,7 +23,7 @@
     <div class="pitch-grid"></div>
   </div>
 
-  <!-- Sticky Header (always keeps Download CTA visible) -->
+  <!-- Sticky Header -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand" aria-label="Football Quiz Home">
@@ -41,18 +41,50 @@
         <a href="#app-info">App Info</a>
       </nav>
 
+      <div class="header-actions">
+        <a
+          href="https://play.google.com/store/apps/details?id=com.footballquiz.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-play btn-sm header-cta"
+        >
+          <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.341V3.155c0-.517.224-.998.61-1.341zm11.244 11.245l2.893 2.893-11.252 6.453 8.359-9.346zm3.896-2.192l2.633 1.51c.823.472.823 1.662 0 2.134l-2.633 1.51-3.175-3.175 3.175-3.179zM6.495 1.595l11.252 6.453-2.893 2.893-8.359-9.346z"/>
+          </svg>
+          <span>Get on Google Play</span>
+        </a>
+
+        <button
+          type="button"
+          id="mobile-menu-btn"
+          class="mobile-menu-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav id="mobile-drawer" class="mobile-drawer hidden" aria-label="Mobile navigation">
+      <a href="#modes">Game Modes</a>
+      <a href="#database">Leagues &amp; Stats</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#demo-quiz">Quick Demo Quiz</a>
+      <a href="#app-info">App Info</a>
       <a
         href="https://play.google.com/store/apps/details?id=com.footballquiz.com"
         target="_blank"
         rel="noopener noreferrer"
-        class="btn btn-play btn-sm header-cta"
+        class="mobile-drawer-play"
       >
-        <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true">
-          <path fill="currentColor" d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.341V3.155c0-.517.224-.998.61-1.341zm11.244 11.245l2.893 2.893-11.252 6.453 8.359-9.346zm3.896-2.192l2.633 1.51c.823.472.823 1.662 0 2.134l-2.633 1.51-3.175-3.175 3.175-3.179zM6.495 1.595l11.252 6.453-2.893 2.893-8.359-9.346z"/>
-        </svg>
-        <span>Get on Google Play</span>
+        Download on Google Play →
       </a>
-    </div>
+    </nav>
   </header>
 
   <main id="top">
@@ -60,6 +92,11 @@
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-content">
+          <div class="hero-top-pill">
+            <span class="pill-dot" aria-hidden="true"></span>
+            <span>100% Free · Offline Mode · 2025/2026 Updated</span>
+          </div>
+
           <div class="app-identity-row">
             <div class="hero-icon-wrap">
               <img src="assets/icon.png" alt="Football Quiz Official App Icon" class="hero-icon" width="96" height="96" />
@@ -72,8 +109,10 @@
             </div>
           </div>
 
+          <p class="hero-eyebrow">Your Ultimate Football Challenge</p>
+
           <h1 class="hero-title">
-            THE ULTIMATE <span class="text-gold">FOOTBALL QUIZ</span> CHALLENGE
+            THE ULTIMATE <span class="text-gold">FOOTBALL QUIZ</span>
           </h1>
 
           <p class="hero-lead">
@@ -102,10 +141,17 @@
               <span class="btn-arrow" aria-hidden="true">→</span>
             </a>
 
-            <a href="#demo-quiz" class="btn btn-outline">
-              Play Quick Demo
+            <a href="#modes" class="btn btn-outline btn-secondary-hero">
+              Explore All Features
             </a>
           </div>
+
+          <!-- Mobile Trust Checkmarks (matches clean centered mobile structure) -->
+          <ul class="hero-trust-list" aria-label="Key highlights">
+            <li><span class="check-dot" aria-hidden="true">✓</span> No Subscriptions</li>
+            <li><span class="check-dot" aria-hidden="true">✓</span> Privacy First</li>
+            <li><span class="check-dot" aria-hidden="true">✓</span> 5,000+ Questions &amp; Multi-Language</li>
+          </ul>
 
           <div class="hero-stats" aria-label="Game highlights">
             <div class="stat-chip">
