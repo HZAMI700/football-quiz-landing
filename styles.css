@@ -13,8 +13,8 @@
   --blue: #0077ff;
   --green: #00d26a;
   --green-dark: #009e4f;
-  --font-display: 'Barlow Condensed', system-ui, sans-serif;
-  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Cairo', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Cairo', system-ui, -apple-system, sans-serif;
   --radius: 18px;
   --shadow: 0 20px 50px rgba(0, 0, 0, 0.48);
 }
@@ -238,12 +238,13 @@ a {
   align-items: center;
   justify-content: center;
   gap: 0.65rem;
+  font-family: inherit;
   font-weight: 700;
   border-radius: 14px;
   border: 1px solid transparent;
   cursor: pointer;
   transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease, border-color 0.18s ease;
-  text-align: left;
+  text-align: start;
 }
 
 .btn:hover {
@@ -286,6 +287,8 @@ a {
 .btn-play-copy {
   display: flex;
   flex-direction: column;
+  align-items: center;
+  text-align: center;
   line-height: 1.05;
 }
 
@@ -489,11 +492,9 @@ a {
 .hero-title {
   margin: 0 0 0.7rem;
   font-family: var(--font-display);
-  font-size: clamp(2.3rem, 4.6vw, 3.85rem);
-  font-weight: 800;
-  line-height: 0.98;
-  letter-spacing: 0.015em;
-  text-transform: uppercase;
+  font-size: clamp(2.1rem, 4.1vw, 3.35rem);
+  font-weight: 900;
+  line-height: 1.15;
 }
 
 .text-gold {
@@ -665,7 +666,7 @@ a {
   justify-content: space-between;
   gap: 1.5rem;
   padding: clamp(1.25rem, 3vw, 2.25rem);
-  background: linear-gradient(90deg, rgba(4, 11, 27, 0.92) 0%, rgba(4, 11, 27, 0.65) 55%, rgba(4, 11, 27, 0.45) 100%);
+  background: linear-gradient(270deg, rgba(4, 11, 27, 0.92) 0%, rgba(4, 11, 27, 0.65) 55%, rgba(4, 11, 27, 0.45) 100%);
 }
 
 .banner-overlay h2 {
@@ -950,10 +951,11 @@ a {
   border: 1px solid var(--border);
   border-radius: 12px;
   padding: 0.85rem 1rem;
+  font-family: inherit;
   font-size: 0.95rem;
   font-weight: 600;
   cursor: pointer;
-  text-align: left;
+  text-align: start;
   transition: all 0.15s ease;
 }
 
@@ -1303,7 +1305,8 @@ a {
   }
 
   .hero-title {
-    font-size: clamp(2rem, 8.2vw, 2.45rem);
+    font-size: clamp(1.85rem, 7.6vw, 2.3rem);
+    line-height: 1.18;
     margin-bottom: 0.55rem;
   }
 

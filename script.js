@@ -60,24 +60,24 @@
     if (e.key === 'Escape') closeLightbox();
   });
 
-  // 3. Interactive 3-question warmup quiz (inspired by the in-game screenshots)
+  // 3. اختبار إحماء تفاعلي من 3 أسئلة (مستوحى من لقطات اللعبة)
   const QUESTIONS = [
     {
-      clue: 'Clue: Dinamo Zagreb (2003) → Tottenham (2008) → Real Madrid (2012) · Oldest Ballon d’Or winner',
-      question: 'Guess the Transfers: Who is this legendary midfielder?',
-      options: ['Luka Modrić', 'Ivan Rakitić', 'Mateo Kovačić', 'Toni Kroos'],
+      clue: 'تلميح: دينامو زغرب (2003) ← توتنهام (2008) ← ريال مدريد (2012) · أكبر فائز بالكرة الذهبية',
+      question: 'خمّن الانتقالات: من هو لاعب الوسط الأسطوري في هذه المسيرة؟',
+      options: ['لوكا مودريتش', 'إيفان راكيتيتش', 'ماتيو كوفاسيتش', 'توني كروس'],
       answer: 0,
     },
     {
-      clue: 'Clue: Most capped Italian player · World Cup champion goalkeeper',
-      question: 'Guess the Legend: Who is shown in the classic Italy puzzle?',
-      options: ['Fabio Cannavaro', 'Gianluigi Buffon', 'Andrea Pirlo', 'Paolo Maldini'],
+      clue: 'تلميح: أكثر لاعب مشاركة مع منتخب إيطاليا · حارس مرمى متوّج بكأس العالم',
+      question: 'خمّن الأسطورة: من هو الحارس الإيطالي الأيقوني؟',
+      options: ['فابيو كانافارو', 'جانلويجي بوفون', 'أندريا بيرلو', 'باولو مالديني'],
       answer: 1,
     },
     {
-      clue: 'Clue: Famous La Masia academy · 2025-26 XI (4-3-3)',
-      question: 'Guess the Club Logo: Which European giant is famous for La Masia?',
-      options: ['Real Madrid', 'Atlético Madrid', 'FC Barcelona', 'Sevilla FC'],
+      clue: 'تلميح: أكاديمية لا ماسيا الشهيرة · تشكيلة 4-3-3 لموسم 2025-26',
+      question: 'خمّن شعار النادي: أي نادٍ أوروبي عريق يشتهر بأكاديمية لا ماسيا؟',
+      options: ['ريال مدريد', 'أتلتيكو مدريد', 'نادي برشلونة', 'إشبيلية'],
       answer: 2,
     },
   ];
@@ -102,14 +102,14 @@
     if (idx >= QUESTIONS.length) {
       stage.classList.add('hidden');
       done.classList.remove('hidden');
-      if (finalScoreEl) finalScoreEl.textContent = `You scored ${score}/${QUESTIONS.length}!`;
+      if (finalScoreEl) finalScoreEl.textContent = `نتيجتك: ${score} من ${QUESTIONS.length}!`;
       return;
     }
 
     locked = false;
     const item = QUESTIONS[idx];
-    progressEl.textContent = `Question ${idx + 1} of ${QUESTIONS.length}`;
-    scoreEl.textContent = `Score: ${score}`;
+    progressEl.textContent = `السؤال ${idx + 1} من ${QUESTIONS.length}`;
+    scoreEl.textContent = `النتيجة: ${score}`;
     clueEl.textContent = item.clue;
     questionEl.textContent = item.question;
     feedbackEl.textContent = '';
@@ -135,14 +135,14 @@
     if (chosen === item.answer) {
       score += 1;
       chosenBtn.classList.add('correct');
-      if (feedbackEl) feedbackEl.textContent = 'Goal! Correct answer.';
+      if (feedbackEl) feedbackEl.textContent = 'هدف! إجابة صحيحة.';
     } else {
       chosenBtn.classList.add('wrong');
       buttons[item.answer]?.classList.add('correct');
-      if (feedbackEl) feedbackEl.textContent = `Close! The answer is ${item.options[item.answer]}.`;
+      if (feedbackEl) feedbackEl.textContent = `قريب جداً! الإجابة الصحيحة هي: ${item.options[item.answer]}.`;
     }
 
-    if (scoreEl) scoreEl.textContent = `Score: ${score}`;
+    if (scoreEl) scoreEl.textContent = `النتيجة: ${score}`;
     setTimeout(() => {
       idx += 1;
       renderQuestion();

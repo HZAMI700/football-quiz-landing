@@ -1,44 +1,44 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Football Quiz — Guess 1,000+ Players, Clubs &amp; Legends | Google Play</title>
-  <meta name="description" content="Are you the GOAT of football knowledge? Guess 1,000+ footballers, 500+ clubs, and 5,000+ questions across Daily Quiz, 1v1 Duels, Survival Mode, and League Climb. Download free on Google Play." />
-  <meta property="og:title" content="Football Quiz — Test Your Football Knowledge" />
-  <meta property="og:description" content="Guess 1,000+ footballers! Test your soccer IQ in daily quiz duels. Free on Google Play." />
+  <title>كويز كرة القدم — خمّن أكثر من 1,000 لاعب ونادي | Google Play</title>
+  <meta name="description" content="هل أنت الأفضل في معرفة كرة القدم؟ خمّن أكثر من 1,000 لاعب و500 نادٍ وأجب عن أكثر من 5,000 سؤال في التحدي اليومي، مبارزات 1 ضد 1، ووضع البقاء. حمّل مجاناً من Google Play." />
+  <meta property="og:title" content="كويز كرة القدم — اختبر معلوماتك الكروية" />
+  <meta property="og:description" content="خمّن أكثر من 1,000 لاعب كرة قدم واختبر ذكاءك الكروي في تحديات يومية مجانية على Google Play." />
   <meta property="og:image" content="assets/banner.png" />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/png" href="assets/icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Background Stadium Atmosphere -->
+  <!-- خلفية أجواء الملعب -->
   <div class="stadium-bg" aria-hidden="true">
     <div class="floodlight floodlight-left"></div>
     <div class="floodlight floodlight-right"></div>
     <div class="pitch-grid"></div>
   </div>
 
-  <!-- Sticky Header -->
+  <!-- الشريط العلوي المثبت -->
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#top" class="brand" aria-label="Football Quiz Home">
-        <img src="assets/icon.png" alt="Football Quiz App Icon" class="brand-icon" width="44" height="44" />
+      <a href="#top" class="brand" aria-label="الرئيسية - كويز كرة القدم">
+        <img src="assets/icon.png" alt="أيقونة تطبيق كويز كرة القدم" class="brand-icon" width="44" height="44" />
         <div class="brand-text">
-          <span class="brand-name">FOOTBALL <span>QUIZ</span></span>
-          <span class="brand-sub">by hzamidev · Trivia</span>
+          <span class="brand-name">كويز <span>كرة القدم</span></span>
+          <span class="brand-sub">Football Quiz · hzamidev</span>
         </div>
       </a>
 
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#modes">Game Modes</a>
-        <a href="#database">Leagues &amp; Stats</a>
-        <a href="#screenshots">Screenshots</a>
-        <a href="#app-info">App Info</a>
+      <nav class="nav-links" aria-label="التنقل الرئيسي">
+        <a href="#modes">أوضاع اللعب</a>
+        <a href="#database">الدوريات والإحصائيات</a>
+        <a href="#screenshots">لقطات الشاشة</a>
+        <a href="#app-info">معلومات اللعبة</a>
       </nav>
 
       <div class="header-actions">
@@ -51,14 +51,14 @@
           <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true">
             <path fill="currentColor" d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.341V3.155c0-.517.224-.998.61-1.341zm11.244 11.245l2.893 2.893-11.252 6.453 8.359-9.346zm3.896-2.192l2.633 1.51c.823.472.823 1.662 0 2.134l-2.633 1.51-3.175-3.175 3.175-3.179zM6.495 1.595l11.252 6.453-2.893 2.893-8.359-9.346z"/>
           </svg>
-          <span>Get on Google Play</span>
+          <span>حمّل من Google Play</span>
         </a>
 
         <button
           type="button"
           id="mobile-menu-btn"
           class="mobile-menu-btn"
-          aria-label="Open navigation menu"
+          aria-label="فتح قائمة التنقل"
           aria-expanded="false"
           aria-controls="mobile-drawer"
         >
@@ -69,57 +69,57 @@
       </div>
     </div>
 
-    <!-- Mobile Navigation Drawer -->
-    <nav id="mobile-drawer" class="mobile-drawer hidden" aria-label="Mobile navigation">
-      <a href="#modes">Game Modes</a>
-      <a href="#database">Leagues &amp; Stats</a>
-      <a href="#screenshots">Screenshots</a>
-      <a href="#demo-quiz">Quick Demo Quiz</a>
-      <a href="#app-info">App Info</a>
+    <!-- قائمة الجوال -->
+    <nav id="mobile-drawer" class="mobile-drawer hidden" aria-label="قائمة الجوال">
+      <a href="#modes">أوضاع اللعب</a>
+      <a href="#database">الدوريات والإحصائيات</a>
+      <a href="#screenshots">لقطات الشاشة</a>
+      <a href="#demo-quiz">اختبار تجريبي سريع</a>
+      <a href="#app-info">معلومات اللعبة</a>
       <a
         href="https://play.google.com/store/apps/details?id=com.footballquiz.com"
         target="_blank"
         rel="noopener noreferrer"
         class="mobile-drawer-play"
       >
-        Download on Google Play →
+        تحميل من Google Play ←
       </a>
     </nav>
   </header>
 
   <main id="top">
-    <!-- ABOVE-THE-FOLD HERO: Game Icon + Core Pitch + Download CTA visible without scrolling -->
+    <!-- القسم الرئيسي (زر التحميل ظاهر مباشرة دون تمرير) -->
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-content">
           <div class="hero-top-pill">
             <span class="pill-dot" aria-hidden="true"></span>
-            <span>100% Free · Offline Mode · 2025/2026 Updated</span>
+            <span>مجاني 100% · يعمل بدون إنترنت · موسم 2025/2026</span>
           </div>
 
           <div class="app-identity-row">
             <div class="hero-icon-wrap">
-              <img src="assets/icon.png" alt="Football Quiz Official App Icon" class="hero-icon" width="96" height="96" />
-              <span class="badge-free">FREE</span>
+              <img src="assets/icon.png" alt="الأيقونة الرسمية لتطبيق كويز كرة القدم" class="hero-icon" width="96" height="96" />
+              <span class="badge-free">مجاني</span>
             </div>
             <div class="hero-badges">
-              <span class="pill pill-gold">2025/2026 Season Updated</span>
-              <span class="pill pill-blue">Offline Mode</span>
-              <span class="pill pill-green">Rated Everyone</span>
+              <span class="pill pill-gold">محدّث لموسم 2025/2026</span>
+              <span class="pill pill-blue">يعمل بدون إنترنت</span>
+              <span class="pill pill-green">مناسب للجميع</span>
             </div>
           </div>
 
-          <p class="hero-eyebrow">Your Ultimate Football Challenge</p>
+          <p class="hero-eyebrow">اختبارك الكروي اليومي</p>
 
           <h1 class="hero-title">
-            THE ULTIMATE <span class="text-gold">FOOTBALL QUIZ</span>
+            تحدي <span class="text-gold">كويز كرة القدم</span>
           </h1>
 
           <p class="hero-lead">
-            Are you the GOAT of football knowledge? Guess <strong>1,000+ footballers</strong> from photos, identify <strong>500+ club crests</strong>, trace iconic transfers, and test your soccer IQ across <strong>5,000+ questions</strong>.
+            هل أنت الأفضل في عالم كرة القدم؟ خمّن أكثر من <strong>1,000 لاعب</strong> من صورهم، وتعرّف على شعارات أكثر من <strong>500 نادٍ</strong>، وتتبّع أشهر الانتقالات، واختبر ذكاءك الكروي عبر <strong>5,000+ سؤال</strong>.
           </p>
 
-          <!-- Primary Google Play Download Button (guaranteed above the fold) -->
+          <!-- زر التحميل الرئيسي من Google Play -->
           <div class="hero-actions">
             <a
               id="hero-download-btn"
@@ -135,77 +135,76 @@
                 <path fill="#00B0FF" d="M6.495 1.595l11.252 6.453-2.893 2.893-8.359-9.346z"/>
               </svg>
               <span class="btn-play-copy">
-                <small>GET IT ON</small>
+                <small>احصل عليه من</small>
                 <strong>Google Play</strong>
               </span>
-              <span class="btn-arrow" aria-hidden="true">→</span>
+              <span class="btn-arrow" aria-hidden="true">←</span>
             </a>
 
             <a href="#modes" class="btn btn-outline btn-secondary-hero">
-              Explore All Features
+              استكشف جميع المميزات
             </a>
           </div>
 
-          <!-- Mobile Trust Checkmarks (matches clean centered mobile structure) -->
-          <ul class="hero-trust-list" aria-label="Key highlights">
-            <li><span class="check-dot" aria-hidden="true">✓</span> No Subscriptions</li>
-            <li><span class="check-dot" aria-hidden="true">✓</span> Privacy First</li>
-            <li><span class="check-dot" aria-hidden="true">✓</span> 5,000+ Questions &amp; Multi-Language</li>
+          <ul class="hero-trust-list" aria-label="أبرز المزايا">
+            <li><span class="check-dot" aria-hidden="true">✓</span> بدون اشتراكات</li>
+            <li><span class="check-dot" aria-hidden="true">✓</span> الخصوصية أولاً</li>
+            <li><span class="check-dot" aria-hidden="true">✓</span> أكثر من 5,000 سؤال وعدة لغات</li>
           </ul>
 
-          <div class="hero-stats" aria-label="Game highlights">
+          <div class="hero-stats" aria-label="إحصائيات اللعبة">
             <div class="stat-chip">
-              <strong>5,000+</strong>
-              <span>Questions</span>
+              <strong>+5,000</strong>
+              <span>سؤال متنوع</span>
             </div>
             <div class="stat-chip">
-              <strong>1,000+</strong>
-              <span>Footballers</span>
+              <strong>+1,000</strong>
+              <span>لاعب كرة قدم</span>
             </div>
             <div class="stat-chip">
-              <strong>500+</strong>
-              <span>World Clubs</span>
+              <strong>+500</strong>
+              <span>نادٍ عالمي</span>
             </div>
             <div class="stat-chip">
               <strong>8</strong>
-              <span>League Tiers</span>
+              <span>درجات دوري</span>
             </div>
           </div>
         </div>
 
-        <!-- Hero Visual Showcase -->
+        <!-- عرض شاشات اللعب -->
         <div class="hero-visual">
           <div class="phone-showcase">
             <div class="phone-frame phone-main">
-              <img src="assets/shot1.png" alt="Football Quiz gameplay — Guess the Club Logo from a 4-3-3 lineup" id="hero-active-shot" />
+              <img src="assets/shot1.png" alt="لقطة لعب — خمّن شعار النادي من تشكيلة 4-3-3" id="hero-active-shot" />
             </div>
             <div class="phone-frame phone-side phone-side-left">
-              <img src="assets/shot2.png" alt="Football Quiz gameplay — Guess the Legend photo challenge" />
+              <img src="assets/shot2.png" alt="لقطة لعب — خمّن الأسطورة من الصورة" />
             </div>
             <div class="phone-frame phone-side phone-side-right">
-              <img src="assets/shot3.png" alt="Football Quiz gameplay — Guess the Transfers career path" />
+              <img src="assets/shot3.png" alt="لقطة لعب — خمّن اللاعب من مسيرة انتقالاته" />
             </div>
           </div>
-          <div class="hero-caption-pills" aria-label="Switch preview screenshot">
-            <button type="button" class="shot-tab active" data-shot="assets/shot1.png">Lineup XI</button>
-            <button type="button" class="shot-tab" data-shot="assets/shot2.png">Guess Legend</button>
-            <button type="button" class="shot-tab" data-shot="assets/shot3.png">Transfers</button>
-            <button type="button" class="shot-tab" data-shot="assets/shot5.png">Club Logo</button>
+          <div class="hero-caption-pills" aria-label="تبديل لقطة العرض">
+            <button type="button" class="shot-tab active" data-shot="assets/shot1.png">تشكيلة 4-3-3</button>
+            <button type="button" class="shot-tab" data-shot="assets/shot2.png">خمّن الأسطورة</button>
+            <button type="button" class="shot-tab" data-shot="assets/shot3.png">الانتقالات</button>
+            <button type="button" class="shot-tab" data-shot="assets/shot5.png">شعار النادي</button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- FEATURE BANNER STRIP -->
+    <!-- شريط البنر الرسمي -->
     <section class="banner-strip">
       <div class="container">
         <div class="banner-card">
-          <img src="assets/banner.png" alt="Football Quiz — Test Your Football Knowledge official banner" class="banner-img" />
+          <img src="assets/banner.png" alt="البنر الرسمي للعبة كويز كرة القدم" class="banner-img" />
           <div class="banner-overlay">
             <div>
               <span class="eyebrow">Football Quiz Master 2026</span>
-              <h2>Every Transfer. Every Trophy. Every Legendary Moment.</h2>
-              <p>From Messi to Mbappé, from the Premier League to the World Cup — prove you know the beautiful game inside out.</p>
+              <h2>كل انتقال. كل لقب. كل لحظة تاريخية.</h2>
+              <p>من ميسي إلى مبابي، ومن الدوري الإنجليزي إلى كأس العالم — أثبت أنك تعرف تفاصيل الساحرة المستديرة عن ظهر قلب.</p>
             </div>
             <a
               href="https://play.google.com/store/apps/details?id=com.footballquiz.com"
@@ -213,139 +212,139 @@
               rel="noopener noreferrer"
               class="btn btn-gold"
             >
-              Download Free Now
+              حمّل مجاناً الآن
             </a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- GAME MODES SECTION -->
+    <!-- أوضاع اللعب -->
     <section id="modes" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">Game Modes for Every Fan</span>
-          <h2>5 Competitive Modes &amp; Puzzle Formats</h2>
-          <p>Whether you're a casual matchday fan or a hardcore stat obsessive, pick your mode and climb from Rookie to GOAT.</p>
+          <span class="eyebrow">أوضاع لعب لكل مشجع</span>
+          <h2>5 أوضاع تنافسية وتحديات بصرية</h2>
+          <p>سواء كنت متابعاً للمباريات الكبرى أو خبيراً في الإحصائيات والأرقام، اختر وضعك المفضل واصعد من مبتدئ إلى أسطورة.</p>
         </div>
 
         <div class="modes-grid">
           <article class="mode-card">
             <div class="mode-icon">📅</div>
-            <h3>Daily Quiz</h3>
-            <p>10 fresh questions every day. Keep your streak alive and climb the global daily leaderboard.</p>
+            <h3>التحدي اليومي (Daily Quiz)</h3>
+            <p>10 أسئلة جديدة يومياً. حافظ على سلسلة إجاباتك الصحيحة وتصدّر قائمة المتصدرين العالمية.</p>
           </article>
 
           <article class="mode-card">
             <div class="mode-icon">⚔️</div>
-            <h3>1v1 Duels</h3>
-            <p>Challenge friends or random opponents in real-time head-to-head football trivia battles.</p>
+            <h3>مبارزات 1 ضد 1</h3>
+            <p>تحدَّ أصدقاءك أو خصوماً عشوائيين في مواجهات ثقافة كروية مباشرة في الوقت الفعلي.</p>
           </article>
 
           <article class="mode-card">
             <div class="mode-icon">🔥</div>
-            <h3>Survival Mode</h3>
-            <p>One wrong answer and you're out. Test your nerve and see how far your streak can go.</p>
+            <h3>وضع البقاء (Survival)</h3>
+            <p>إجابة خاطئة واحدة وتخرج من الجولة. اختبر أعصابك واكتشف إلى أي مدى يمكنك الصمود.</p>
           </article>
 
           <article class="mode-card">
             <div class="mode-icon">🏆</div>
-            <h3>League Climb</h3>
-            <p>Rise through 8 divisions from Rookie to GOAT and unlock exclusive rewards at every level.</p>
+            <h3>صعود الدوريات</h3>
+            <p>ارتقِ عبر 8 درجات من مبتدئ إلى أسطورة (GOAT) واحصل على مكافآت حصرية في كل مستوى.</p>
           </article>
 
           <article class="mode-card">
             <div class="mode-icon">🎯</div>
-            <h3>Category Challenge</h3>
-            <p>Choose your specialty: Premier League, Champions League, World Cup, transfers, tactics &amp; more.</p>
+            <h3>تحدي التصنيفات</h3>
+            <p>اختر تخصصك المفضل: الدوري الإنجليزي، دوري الأبطال، كأس العالم، الانتقالات، التكتيك والمزيد.</p>
           </article>
 
           <article class="mode-card mode-card-highlight">
             <div class="mode-icon">🧩</div>
-            <h3>Visual &amp; Career Puzzles</h3>
-            <p>Guess clubs from 4-3-3 lineups &amp; crests, identify legends from photos, and trace player transfer timelines.</p>
+            <h3>ألغاز بصرية ومسيرة الانتقالات</h3>
+            <p>خمّن الأندية من تشكيلات 4-3-3 والشعارات، وتعرّف على الأساطير من الصور، وتتبع انتقالات النجوم.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- MASSIVE QUESTION DATABASE & FEATURES -->
+    <!-- قاعدة الأسئلة والمميزات -->
     <section id="database" class="section section-alt">
       <div class="container db-grid">
         <div class="db-col">
-          <span class="eyebrow">Massive Question Database</span>
-          <h2>Updated Weekly for the 2025/2026 Season</h2>
+          <span class="eyebrow">قاعدة أسئلة ضخمة</span>
+          <h2>تحديث أسبوعي بمحتوى موسم 2025/2026</h2>
           <p class="muted">
-            Built with thousands of verified football trivia challenges spanning domestic leagues, continental cup nights, and historic international tournaments.
+            تضم اللعبة آلاف الأسئلة المتجددة التي تغطي أقوى الدوريات الأوروبية والعالمية والبطولات القارية والتاريخية.
           </p>
 
-          <div class="league-pills" aria-label="Covered leagues and competitions">
-            <span>Premier League</span>
-            <span>La Liga</span>
-            <span>Serie A</span>
-            <span>Bundesliga</span>
-            <span>Ligue 1</span>
-            <span>UEFA Champions League</span>
-            <span>Europa League</span>
-            <span>FIFA World Cup</span>
-            <span>UEFA Euro</span>
-            <span>Copa América</span>
+          <div class="league-pills" aria-label="البطولات والدوريات المشمولة">
+            <span>الدوري الإنجليزي</span>
+            <span>الدوري الإسباني</span>
+            <span>الدوري الإيطالي</span>
+            <span>الدوري الألماني</span>
+            <span>الدوري الفرنسي</span>
+            <span>دوري أبطال أوروبا</span>
+            <span>الدوري الأوروبي</span>
+            <span>كأس العالم</span>
+            <span>كأس أمم أوروبا</span>
+            <span>كوبا أمريكا</span>
           </div>
 
           <div class="db-numbers">
             <div class="db-num-box">
-              <strong>5,000+</strong>
-              <span>Curated Questions</span>
+              <strong>+5,000</strong>
+              <span>سؤال مُعد بعناية</span>
             </div>
             <div class="db-num-box">
-              <strong>1,000+</strong>
-              <span>Player Photo Cards</span>
+              <strong>+1,000</strong>
+              <span>بطاقة وصورة لاعب</span>
             </div>
             <div class="db-num-box">
-              <strong>500+</strong>
-              <span>Clubs Worldwide</span>
+              <strong>+500</strong>
+              <span>نادٍ حول العالم</span>
             </div>
           </div>
         </div>
 
         <div class="features-col">
-          <span class="eyebrow">Features That Keep You Coming Back</span>
-          <h2>Power-Ups, Offline Play &amp; Global Glory</h2>
+          <span class="eyebrow">مميزات تجعلك تعود كل يوم</span>
+          <h2>مساعدات ذكية، لعب أوفلاين وتنافس عالمي</h2>
 
           <ul class="feature-list">
             <li>
               <span class="feat-badge">💡</span>
               <div>
-                <strong>Hints &amp; Power-Ups</strong>
-                <p>Stuck on a tough level? Use 50/50, Ask the Crowd, Reveal a Letter, or Remove extra letters.</p>
+                <strong>وسائل مساعدة وتعزيزات</strong>
+                <p>هل توقفت عند سؤال صعب؟ استخدم حذف إجابتين (50/50)، أو سؤال الجمهور، أو كشف حرف، أو إزالة الحروف الزائدة.</p>
               </div>
             </li>
             <li>
               <span class="feat-badge">🌍</span>
               <div>
-                <strong>Global Leaderboards</strong>
-                <p>Compete with football fans from every corner of the globe and defend your ranking.</p>
+                <strong>لوحات الصدارة العالمية</strong>
+                <p>نافس الملايين من عشاق كرة القدم حول العالم وارتقِ باسمك إلى القمة.</p>
               </div>
             </li>
             <li>
               <span class="feat-badge">🎖️</span>
               <div>
-                <strong>100+ Achievements &amp; Badges</strong>
-                <p>Earn coins, stars, and unlock over 100 achievements as you master every football era.</p>
+                <strong>أكثر من 100 إنجاز وشارة</strong>
+                <p>اكسب النجوم والعملات وافتح أكثر من 100 إنجاز مع إتقانك لمختلف البطولات والحقب الكروية.</p>
               </div>
             </li>
             <li>
               <span class="feat-badge">✈️</span>
               <div>
-                <strong>Offline Mode &amp; Multi-Language</strong>
-                <p>No internet? Play anytime, anywhere. Available in English, Spanish, French, Arabic, Portuguese &amp; more.</p>
+                <strong>وضع عدم الاتصال ودعم عدة لغات</strong>
+                <p>لا يوجد إنترنت؟ العب في أي وقت ومكان. متوفرة بالعربية والإنجليزية والإسبانية والفرنسية والبرتغالية والمزيد.</p>
               </div>
             </li>
             <li>
               <span class="feat-badge">🆓</span>
               <div>
-                <strong>100% Free to Play</strong>
-                <p>Download and start playing immediately — no subscription required.</p>
+                <strong>مجانية تماماً للعب</strong>
+                <p>حمّل التطبيق وابدأ اللعب فوراً دون الحاجة لأي اشتراك.</p>
               </div>
             </li>
           </ul>
@@ -353,57 +352,57 @@
       </div>
     </section>
 
-    <!-- SCREENSHOTS GALLERY -->
+    <!-- معرض لقطات الشاشة -->
     <section id="screenshots" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">Inside the Game</span>
-          <h2>Official Screenshots</h2>
-          <p>Click any screenshot to inspect it full-size.</p>
+          <span class="eyebrow">من داخل اللعبة</span>
+          <h2>لقطات الشاشة الرسمية</h2>
+          <p>اضغط على أي صورة لعرضها بالحجم الكامل.</p>
         </div>
 
         <div class="gallery-grid">
-          <button type="button" class="shot-card" data-full="assets/shot1.png" data-caption="Guess the Club Logo — 4-3-3 Starting XI (2025-26)">
-            <img src="assets/shot1.png" alt="Guess the Club Logo 4-3-3 lineup puzzle" />
-            <span>Lineup XI Puzzle</span>
+          <button type="button" class="shot-card" data-full="assets/shot1.png" data-caption="خمّن شعار النادي — تشكيلة 4-3-3 لموسم 2025-26">
+            <img src="assets/shot1.png" alt="لغز تخمين النادي من تشكيلة 4-3-3" />
+            <span>تشكيلة 4-3-3</span>
           </button>
 
-          <button type="button" class="shot-card" data-full="assets/shot2.png" data-caption="Guess the Legend — Most Capped Italian Player">
-            <img src="assets/shot2.png" alt="Guess the Legend photo quiz" />
-            <span>Guess the Legend</span>
+          <button type="button" class="shot-card" data-full="assets/shot2.png" data-caption="خمّن الأسطورة — أكثر لاعب مشاركة مع منتخب إيطاليا">
+            <img src="assets/shot2.png" alt="لغز خمّن الأسطورة بالصورة" />
+            <span>خمّن الأسطورة</span>
           </button>
 
-          <button type="button" class="shot-card" data-full="assets/shot3.png" data-caption="Guess the Transfers — Trace the Career Path">
-            <img src="assets/shot3.png" alt="Guess the Transfers career path puzzle" />
-            <span>Transfer Timeline</span>
+          <button type="button" class="shot-card" data-full="assets/shot3.png" data-caption="خمّن مسيرة الانتقالات — تتبع مسار اللاعب">
+            <img src="assets/shot3.png" alt="لغز مسيرة انتقالات اللاعب" />
+            <span>مسيرة الانتقالات</span>
           </button>
 
-          <button type="button" class="shot-card" data-full="assets/shot5.png" data-caption="Guess the Club Logo — Iconic Crests">
-            <img src="assets/shot5.png" alt="Guess the Club Logo crest puzzle" />
-            <span>Club Crest Quiz</span>
+          <button type="button" class="shot-card" data-full="assets/shot5.png" data-caption="خمّن شعار النادي — أشهر الشعارات العالمية">
+            <img src="assets/shot5.png" alt="لغز شعار النادي" />
+            <span>شعار النادي</span>
           </button>
 
-          <button type="button" class="shot-card" data-full="assets/shot4.png" data-caption="Football Quiz — Test Your Football Knowledge">
-            <img src="assets/shot4.png" alt="Football Quiz splash and loading screen" />
-            <span>Matchday UI</span>
+          <button type="button" class="shot-card" data-full="assets/shot4.png" data-caption="كويز كرة القدم — اختبر معلوماتك الكروية">
+            <img src="assets/shot4.png" alt="شاشة التحميل وواجهة كويز كرة القدم" />
+            <span>واجهة المباريات</span>
           </button>
         </div>
       </div>
     </section>
 
-    <!-- INTERACTIVE MINI-DEMO QUIZ -->
+    <!-- اختبار تجريبي مصغر -->
     <section id="demo-quiz" class="section section-alt">
       <div class="container">
         <div class="quiz-box">
           <div class="quiz-head">
-            <span class="eyebrow">Try a 3-Question Warmup</span>
-            <h2>Think You Know Football?</h2>
+            <span class="eyebrow">جرّب إحماءً من 3 أسئلة</span>
+            <h2>هل تظن أنك خبير كرة قدم؟</h2>
           </div>
 
           <div id="quiz-stage" class="quiz-stage">
             <div class="quiz-meta">
-              <span id="quiz-progress">Question 1 of 3</span>
-              <span id="quiz-score">Score: 0</span>
+              <span id="quiz-progress">السؤال 1 من 3</span>
+              <span id="quiz-score">النتيجة: 0</span>
             </div>
             <p id="quiz-clue" class="quiz-clue"></p>
             <h3 id="quiz-question" class="quiz-question"></h3>
@@ -412,8 +411,8 @@
           </div>
 
           <div id="quiz-done" class="quiz-done hidden">
-            <h3>Warmup Complete! <span id="quiz-final-score"></span></h3>
-            <p>Ready for 5,000+ real questions, 1v1 Duels, and Survival Mode?</p>
+            <h3>انتهى الإحماء! <span id="quiz-final-score"></span></h3>
+            <p>هل أنت مستعد لأكثر من 5,000 سؤال حقيقي، ومبارزات 1 ضد 1، ووضع البقاء؟</p>
             <div class="quiz-done-actions">
               <a
                 href="https://play.google.com/store/apps/details?id=com.footballquiz.com"
@@ -421,101 +420,101 @@
                 rel="noopener noreferrer"
                 class="btn btn-play"
               >
-                Download Football Quiz on Google Play
+                حمّل كويز كرة القدم من Google Play
               </a>
-              <button type="button" id="quiz-restart" class="btn btn-outline">Play Again</button>
+              <button type="button" id="quiz-restart" class="btn btn-outline">العب مجدداً</button>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- COMPLETE APP INFO & GOOGLE PLAY METADATA -->
+    <!-- المعلومات الكاملة للتطبيق -->
     <section id="app-info" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">Google Play Store Details</span>
-          <h2>Complete Game &amp; Technical Information</h2>
+          <span class="eyebrow">بيانات متجر Google Play</span>
+          <h2>معلومات اللعبة والمواصفات الكاملة</h2>
         </div>
 
         <div class="info-layout">
           <div class="info-summary-card">
             <div class="info-header">
-              <img src="assets/icon.png" alt="Football Quiz Icon" width="72" height="72" class="info-icon" />
+              <img src="assets/icon.png" alt="أيقونة كويز كرة القدم" width="72" height="72" class="info-icon" />
               <div>
-                <h3>Football Quiz</h3>
-                <p class="dev-name">Offered by <strong>hzamidev</strong> · Trivia</p>
+                <h3>Football Quiz — كويز كرة القدم</h3>
+                <p class="dev-name">مقدّم من <strong>hzamidev</strong> · ألعاب معلومات (Trivia)</p>
                 <div class="info-tags">
-                  <span>Free</span>
-                  <span>Contains ads</span>
-                  <span>Everyone</span>
+                  <span>مجاني</span>
+                  <span>يتضمن إعلانات</span>
+                  <span>مناسب للجميع</span>
                 </div>
               </div>
             </div>
 
             <div class="info-specs">
               <div class="spec-item">
-                <span>Package ID</span>
-                <strong>com.footballquiz.com</strong>
+                <span>معرّف الحزمة (Package ID)</span>
+                <strong dir="ltr">com.footballquiz.com</strong>
               </div>
               <div class="spec-item">
-                <span>Version</span>
+                <span>الإصدار الحالي</span>
                 <strong>1.1.0</strong>
               </div>
               <div class="spec-item">
-                <span>Requires Android</span>
-                <strong>7.0 and up</strong>
+                <span>يتطلب نظام أندرويد</span>
+                <strong>7.0 أو أحدث</strong>
               </div>
               <div class="spec-item">
-                <span>Updated on</span>
-                <strong>Nov 30, 2026</strong>
+                <span>آخر تحديث</span>
+                <strong>30 نوفمبر 2026</strong>
               </div>
               <div class="spec-item">
-                <span>Released on</span>
-                <strong>Oct 11, 2026</strong>
+                <span>تاريخ الإصدار</span>
+                <strong>11 أكتوبر 2026</strong>
               </div>
               <div class="spec-item">
-                <span>Downloads</span>
-                <strong>100+</strong>
+                <span>عدد التنزيلات</span>
+                <strong>+100</strong>
               </div>
               <div class="spec-item">
-                <span>Content Rating</span>
-                <strong>Everyone</strong>
+                <span>التصنيف العمري</span>
+                <strong>للجميع (Everyone)</strong>
               </div>
               <div class="spec-item">
-                <span>Languages</span>
-                <strong>EN, ES, FR, AR, PT &amp; more</strong>
+                <span>اللغات المدعومة</span>
+                <strong>العربية، الإنجليزية، الإسبانية، الفرنسية، البرتغالية والمزيد</strong>
               </div>
             </div>
 
             <div class="whats-new">
-              <h4>What's New (v1.1.0)</h4>
-              <p>New version of the game — fixed many issues and bugs for smoother quiz duels and faster level progression.</p>
+              <h4>ما الجديد في الإصدار 1.1.0</h4>
+              <p>إصدار جديد من اللعبة يتضمن إصلاح العديد من المشاكل والأخطاء لتجربة لعب أكثر سلاسة وسرعة.</p>
             </div>
           </div>
 
           <div class="info-safety-card">
-            <h3>Data Safety &amp; Developer Info</h3>
+            <h3>أمان البيانات ومعلومات المطوّر</h3>
             <ul class="safety-list">
               <li>
-                <strong>🔒 No data shared with third parties</strong>
-                <span>Declared by developer on Google Play Data Safety.</span>
+                <strong>🔒 لا تتم مشاركة أي بيانات مع أطراف ثالثة</strong>
+                <span>وفق إقرار المطوّر في قسم أمان البيانات على Google Play.</span>
               </li>
               <li>
-                <strong>🛡️ No data collected</strong>
-                <span>Play without invasive personal data collection.</span>
+                <strong>🛡️ لا يتم جمع أي بيانات شخصية</strong>
+                <span>استمتع باللعب دون جمع بياناتك.</span>
               </li>
               <li>
-                <strong>👨‍👩‍👧 Play Families Policy</strong>
-                <span>Committed to follow the Google Play Families Policy.</span>
+                <strong>👨‍👩‍👧 الالتزام بسياسة العائلات على Google Play</strong>
+                <span>تطبيق آمن ومناسب لجميع أفراد العائلة.</span>
               </li>
               <li>
-                <strong>✉️ Developer Contact</strong>
-                <span><a href="mailto:hzamidev@gmail.com">hzamidev@gmail.com</a> · Tunisia</span>
+                <strong>✉️ تواصل مع المطوّر</strong>
+                <span><a href="mailto:hzamidev@gmail.com" dir="ltr">hzamidev@gmail.com</a> · تونس</span>
               </li>
               <li>
-                <strong>📄 Privacy Policy</strong>
-                <span><a href="https://sites.google.com/view/football-quiz-policy/accueil" target="_blank" rel="noopener noreferrer">Official Privacy Policy</a></span>
+                <strong>📄 سياسة الخصوصية</strong>
+                <span><a href="https://sites.google.com/view/football-quiz-policy/accueil" target="_blank" rel="noopener noreferrer">عرض سياسة الخصوصية الرسمية</a></span>
               </li>
             </ul>
 
@@ -525,7 +524,7 @@
               rel="noopener noreferrer"
               class="btn btn-play btn-full"
             >
-              Open in Google Play Store →
+              افتح الصفحة في متجر Google Play ←
             </a>
           </div>
         </div>
@@ -536,21 +535,21 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <img src="assets/icon.png" alt="Football Quiz Icon" width="32" height="32" />
-        <span>Football Quiz (com.footballquiz.com) · Developer: hzamidev</span>
+        <img src="assets/icon.png" alt="أيقونة كويز كرة القدم" width="32" height="32" />
+        <span>كويز كرة القدم (com.footballquiz.com) · المطوّر: hzamidev</span>
       </div>
       <div class="footer-links">
         <a href="https://play.google.com/store/apps/details?id=com.footballquiz.com" target="_blank" rel="noopener noreferrer">Google Play</a>
-        <a href="https://sites.google.com/view/football-quiz-policy/accueil" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
-        <a href="mailto:hzamidev@gmail.com">Support</a>
+        <a href="https://sites.google.com/view/football-quiz-policy/accueil" target="_blank" rel="noopener noreferrer">سياسة الخصوصية</a>
+        <a href="mailto:hzamidev@gmail.com">الدعم الفني</a>
       </div>
     </div>
   </footer>
 
-  <!-- Lightbox Modal for Screenshots -->
-  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Screenshot preview">
-    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close preview">×</button>
-    <img id="lightbox-img" alt="Screenshot preview" />
+  <!-- عارض الصور المكبر -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="معاينة لقطة الشاشة">
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="إغلاق المعاينة">×</button>
+    <img id="lightbox-img" alt="معاينة لقطة الشاشة" />
     <p id="lightbox-caption"></p>
   </div>
 
